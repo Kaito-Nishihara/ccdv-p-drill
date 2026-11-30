@@ -1,0 +1,28 @@
+# 問題ドリルを組み立てて、手元で開く
+# 起動: docker compose -f drill/compose.yaml up -d   →  http://localhost:8006
+# 停止: docker compose -f drill/compose.yaml down
+# 問題を足したら: docker compose -f drill/compose.yaml run --rm build
+name: ccdv-p-drill
+
+services:
+  # questions/ の問題から dist/ の HTML を組み立てる。終わったら止まる
+  build:
+    image: python:3.12-alpine
+    working_dir: /work
+    volumes:
+      - .:/work
+    command: ["python", "-I", "tools/build.py"]
+
+  # 組み立てた HTML を配る
+  web:
+    image: nginx:1.27-alpine
+    ports:
+      # 手元の機械からだけ開けるようにする
+      - "127.0.0.1:8006:80"
+    volumes:
+      # 配るだけなので、読み取り専用で渡す
+      - ./dist:/usr/share/nginx/html:ro
+    depends_on:
+      build:
+        condition: service_completed_successfully
+    restart: unless-stopped

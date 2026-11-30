@@ -1,0 +1,5 @@
+# 組み立ての結果。GitHub Actions が毎回作るので入れない
+dist/
+# 貼り付けの原文。questions/ に取り込み済みで、サイトには要らない
+inbox/
+__pycache__/

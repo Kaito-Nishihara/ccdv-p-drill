@@ -1,0 +1,66 @@
+{
+  "exam": {
+    "code": "CCDV-P",
+    "title": "CCDV-P ドリル",
+    "subtitle": "Claude Certified Developer – Professional の練習問題",
+    "minutesPerItem": 1.714
+  },
+  "domains": [
+    {
+      "no": 1,
+      "name": "高度なエージェントの設計と統制",
+      "en": "Advanced Agent Architecture and Orchestration",
+      "weight": 17,
+      "aliases": ["高度なエージェントアーキテクチャとオーケストレーション", "高度なエージェントアーキテクチャ", "エージェントアーキテクチャとオーケストレーション"]
+    },
+    {
+      "no": 2,
+      "name": "本番の統合、信頼性、知識の裏づけ",
+      "en": "Production Integration, Reliability, and Knowledge Grounding",
+      "weight": 20,
+      "aliases": ["本番統合、信頼性、ナレッジグラウンディング", "本番統合・信頼性・ナレッジグラウンディング", "本番環境の統合、信頼性、知識のグラウンディング", "本番環境の統合、信頼性、知識グラウンディング"]
+    },
+    {
+      "no": 3,
+      "name": "可観測性と本番の監視",
+      "en": "Observability and Production Monitoring",
+      "weight": 12,
+      "aliases": ["オブザーバビリティと本番監視", "可観測性と本番監視", "オブザーバビリティと本番環境の監視", "オブザーバビリティと本番環境のモニタリング"]
+    },
+    {
+      "no": 4,
+      "name": "高度なデバッグと障害対応",
+      "en": "Advanced Debugging and Incident Response",
+      "weight": 10,
+      "aliases": ["高度なデバッグとインシデント対応", "高度なデバッグとインシデントレスポンス"]
+    },
+    {
+      "no": 5,
+      "name": "評価の仕組みづくりと品質保証",
+      "en": "Evaluation Engineering and Quality Assurance",
+      "weight": 12,
+      "aliases": ["評価エンジニアリングと品質保証", "評価エンジニアリングとQA"]
+    },
+    {
+      "no": 6,
+      "name": "大規模でのコストと遅延の最適化",
+      "en": "Cost and Latency Optimization at Scale",
+      "weight": 8,
+      "aliases": ["大規模なコストとレイテンシの最適化", "スケールでのコストとレイテンシの最適化", "コストとレイテンシの最適化", "大規模環境でのコストとレイテンシの最適化"]
+    },
+    {
+      "no": 7,
+      "name": "実行時のガードレールと本番のセキュリティ",
+      "en": "Runtime Guardrails and Production Security",
+      "weight": 11,
+      "aliases": ["ランタイムガードレールと本番セキュリティ", "ランタイムガードレールと本番環境のセキュリティ", "ランタイムのガードレールと本番環境のセキュリティ"]
+    },
+    {
+      "no": 8,
+      "name": "ソフトウェア開発でのエージェント群の運用",
+      "en": "Agent Fleet Operations for Software Delivery",
+      "weight": 10,
+      "aliases": ["ソフトウェア提供のためのエージェントフリート運用", "ソフトウェアデリバリーのためのエージェントフリート運用", "エージェントフリート運用"]
+    }
+  ]
+}
